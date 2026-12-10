@@ -16,10 +16,11 @@
 
 ## 👨‍💻 About me
 
-- 💼 Full stack developer at the Software Production Center of the Argentine Army: Laravel APIs, a React + TypeScript intranet, SSO with Keycloak and Docker-based environments.
-- 🎓 University Technician in Programming — UTN FRA (2026).
-- 🔭 Open to **Junior / Semi-Senior full stack** roles — remote or Buenos Aires.
-- ⚡ I like building things end to end: from the database and the API to a polished, tested UI.
+I'm a full stack developer from Buenos Aires. I work at the Argentine Army's Software Production Center, where I build Laravel APIs and an internal site in React and TypeScript. Lately I've been adding Keycloak login to it.
+
+I got my degree as a University Technician in Programming at UTN FRA in 2026. Outside of work I keep building my own projects, and a few of them are below.
+
+I'm currently looking for a junior or semi-senior full stack role, remote or in Buenos Aires.
 
 ## 🛠️ Tech stack
 
