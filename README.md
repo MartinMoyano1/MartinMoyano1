@@ -5,6 +5,7 @@
 - 💼 Full stack developer at the Software Production Center of the Argentine Army: Laravel APIs, a React + TypeScript intranet, SSO with Keycloak and Docker-based environments.
 - 🎓 University Technician in Programming — UTN FRA (2026).
 - 🔭 Open to **Junior / Semi-Senior full stack** roles — remote or Buenos Aires.
+- 🌐 [Portfolio](https://martin-moyano-portfolio.web.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/martin-moyano-/)
 
 ---
 
